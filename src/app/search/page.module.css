@@ -1,0 +1,27 @@
+.container {
+  padding: 100px 2rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.queryHighlight {
+  color: var(--primary-color);
+  font-style: italic;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.noResults {
+  text-align: center;
+  margin-top: 4rem;
+  color: var(--text-gray);
+  font-size: 1.2rem;
+}
