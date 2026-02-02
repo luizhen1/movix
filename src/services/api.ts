@@ -1,5 +1,5 @@
 const API_KEY = process.env.NEXT_PUBLIC_TMDB_API_KEY;
-const BASE_URL = process.env.NEXT_PUBLIC_TMDB_BASE_URL;
+const BASE_URL = 'https://api.themoviedb.org/3';
 
 async function fetchTMDB(endpoint: string, params: Record<string, string> = {}) {
   const queryParams = new URLSearchParams({
